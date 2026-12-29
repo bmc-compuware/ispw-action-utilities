@@ -47,6 +47,7 @@
     "@vercel/ncc": "^0.38.4"
   },
   "overrides": {
-    "serialize-javascript": "7.0.5"
+    "serialize-javascript": "7.0.5",
+    "cross-spawn": "7.1.2"
   }
 }
